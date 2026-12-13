@@ -3,8 +3,4 @@
 - The previous account is cancelled, so this is my new account from today.
 - I'm back！！！！
 - Go + React！！！
-1312144
-44
-！！！13131
-！！！
-  1312323
+13121
