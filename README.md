@@ -3,6 +3,4 @@
 - The previous account is cancelled, so this is my new account from today.
 - I'm back！！！！！！！
 - Go + React！！！！
-！！！！！4654564564
-123123131333
-1232ff3234242
+！！！！！4654
